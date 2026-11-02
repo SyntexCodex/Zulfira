@@ -47,6 +47,24 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       priceCurrency: "PKR",
       price: product.price,
       availability: "https://schema.org/InStock",
+shippingDetails: {
+  "@type": "OfferShippingDetails",
+  shippingRate: {
+    "@type": "MonetaryAmount",
+    value: product.slug === "complete-ritual-bundle" ? 0 : 200,
+    currency: "PKR",
+  },
+  shippingDestination: {
+    "@type": "DefinedRegion",
+    addressCountry: "PK",
+  },
+},
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        applicableCountry: "PK",
+        returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+        merchantReturnDays: 7,
+      },
     },
     aggregateRating: {
       "@type": "AggregateRating",
