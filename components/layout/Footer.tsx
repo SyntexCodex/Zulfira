@@ -54,7 +54,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-3.5 text-[13.5px] text-white/60">
               <li className="flex items-start gap-2.5">
                 <User className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
-                <span>Syed Muzammil Ahmad Bukhari</span>
+                <span>Syed Muzammil Ahmad Bukhari (Owner/Operator)</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
