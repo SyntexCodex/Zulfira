@@ -20,7 +20,7 @@ export default function ContactPage() {
             <ul className="mt-5 space-y-4 text-[14.5px]">
               <li className="flex items-start gap-3">
                 <User className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
-                <span className="font-semibold">Syed Muzammil Ahmad Bukhari</span>
+                <span className="font-semibold">Syed Muzammil Ahmad Bukhari (Owner/Operator)</span>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
