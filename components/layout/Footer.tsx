@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { User, Phone, Mail, MapPin } from "lucide-react";
 import { FacebookIcon, InstagramIcon, TiktokIcon } from "@/components/SocialIcons";
-import { CONTACT, SOCIAL_LINKS } from "@/lib/site";
+import { SOCIAL_LINKS } from "@/lib/site";
 
 const QUICK_LINKS = [
   { label: "Privacy Policy", href: "/policies/privacy-policy" },
@@ -53,18 +53,22 @@ export default function Footer() {
             <h4 className="text-[12px] font-extrabold uppercase tracking-[0.22em] text-gold">Contact Information</h4>
             <ul className="mt-5 space-y-3.5 text-[13.5px] text-white/60">
               <li className="flex items-start gap-2.5">
+                <User className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
+                <span>Syed Muzammil Ahmad Bukhari</span>
+              </li>
+              <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
-                <a href={`tel:${CONTACT.phoneDisplay.replace(/-/g, "")}`} className="hover:text-gold">
-                  {CONTACT.phoneDisplay}
+                <a href="tel:+923092161570" className="hover:text-gold">
+                  +923092161570
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
-                <span>{CONTACT.email}</span>
+                <a href="mailto:syntexcodex@gmail.com" className="hover:text-gold">syntexcodex@gmail.com</a>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
-                <span>{CONTACT.address}</span>
+                <span>Ward no 19 Street No 3 Muhallah Faizabad Lodhran</span>
               </li>
             </ul>
           </div>
