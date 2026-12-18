@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Leaf, Eye, HeartHandshake } from "lucide-react";
+import { ArrowRight, Leaf, Eye, HeartHandshake, User, Phone, Mail, MapPin } from "lucide-react";
 import Reveal, { SectionHeading } from "@/components/Reveal";
 
 export const metadata: Metadata = {
@@ -100,6 +100,34 @@ export default function AboutPage() {
               <p className="mt-2 text-sm text-white/60">{l}</p>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20">
+        <SectionHeading
+          eyebrow="Contact"
+          title={<>Get in touch with us.</>}
+          copy="Questions about your order or our products? Reach us using the details below."
+        />
+        <div className="card-soft mx-auto mt-10 max-w-2xl p-8">
+          <ul className="space-y-4 text-[15px]">
+            <li className="flex items-start gap-3">
+              <User className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
+              <span className="font-semibold">Syed Muzammil Ahmad Bukhari</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <Phone className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
+              <a href="tel:+923092161570" className="font-semibold hover:underline">+923092161570</a>
+            </li>
+            <li className="flex items-start gap-3">
+              <Mail className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
+              <a href="mailto:syntexcodex@gmail.com" className="hover:underline">syntexcodex@gmail.com</a>
+            </li>
+            <li className="flex items-start gap-3">
+              <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
+              <span>Ward no 19 Street No 3 Muhallah Faizabad Lodhran</span>
+            </li>
+          </ul>
         </div>
       </section>
     </div>
