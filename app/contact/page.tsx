@@ -1,6 +1,6 @@
 "use client";
 
-import { Phone, Mail, MapPin, Clock, Send } from "lucide-react";
+import { User, Phone, Mail, MapPin, Clock, Send } from "lucide-react";
 import Reveal, { SectionHeading } from "@/components/Reveal";
 import { CONTACT } from "@/lib/site";
 
@@ -19,18 +19,22 @@ export default function ContactPage() {
             <h3 className="section-title text-xl">Contact details</h3>
             <ul className="mt-5 space-y-4 text-[14.5px]">
               <li className="flex items-start gap-3">
+                <User className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
+                <span className="font-semibold">Syed Muzammil Ahmad Bukhari</span>
+              </li>
+              <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
-                <a href={`tel:${CONTACT.phoneDisplay.replace(/-/g, "")}`} className="font-semibold hover:underline">
-                  {CONTACT.phoneDisplay}
+                <a href="tel:+923092161570" className="font-semibold hover:underline">
+                  +923092161570
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
-                <a href={`mailto:${CONTACT.email}`} className="hover:underline">{CONTACT.email}</a>
+                <a href="mailto:syntexcodex@gmail.com" className="hover:underline">syntexcodex@gmail.com</a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
-                <span>{CONTACT.address}</span>
+                <span>Ward no 19 Street No 3 Muhallah Faizabad Lodhran</span>
               </li>
               <li className="flex items-start gap-3">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-coal" />
@@ -54,7 +58,7 @@ export default function ContactPage() {
                 const fd = new FormData(e.currentTarget as HTMLFormElement);
                 const subject = encodeURIComponent(`Website enquiry from ${fd.get("name")}`);
                 const body = encodeURIComponent(String(fd.get("message") ?? ""));
-                window.location.href = `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
+                window.location.href = `mailto:syntexcodex@gmail.com?subject=${subject}&body=${body}`;
               }}
             >
               <input name="name" required placeholder="Your name" className="input-clean w-full rounded-xl px-5 py-3.5 text-[15px]" />
